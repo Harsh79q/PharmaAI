@@ -1,0 +1,18 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Python
+backend/venv/
+backend/__pycache__/
+*.py[cod]
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Legacy local helper that contains an old credential
+fix_project.ps1

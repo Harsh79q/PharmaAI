@@ -1,0 +1,134 @@
+Test Case 1: COVID-19
+Transmission Patterns
+airborne, respiratory droplets, human-to-human
+Genome Type
+ssRNA positive sense
+Protein Features
+spike glycoprotein, main protease
+Replication Behavior
+cytoplasmic replication, rapid cycle
+Cell Entry Mechanisms
+ACE2 binding, endosomal entry
+Immune Evasion Strategies
+interferon suppression, antigen variation
+Expected Prediction
+Coronavirus-like pathogen
+Family: Coronaviridae
+High confidence
+Test Case 2: Influenza Virus
+Transmission Patterns
+airborne, respiratory droplets
+Genome Type
+segmented ssRNA
+Protein Features
+hemagglutinin, neuraminidase
+Replication Behavior
+nuclear replication
+Cell Entry Mechanisms
+sialic acid binding
+Immune Evasion Strategies
+antigenic drift, antigenic shift
+Expected Prediction
+Influenza-like pathogen
+Family: Orthomyxoviridae
+Test Case 3: Dengue Virus
+Transmission Patterns
+mosquito-borne, vector transmission
+Genome Type
+positive-sense ssRNA
+Protein Features
+envelope protein, NS3 protease
+Replication Behavior
+cytoplasmic replication
+Cell Entry Mechanisms
+receptor-mediated endocytosis
+Immune Evasion Strategies
+antibody dependent enhancement
+Expected Prediction
+Flavivirus
+Family: Flaviviridae
+Test Case 4: Ebola Virus
+Transmission Patterns
+body fluids, zoonotic transmission
+Genome Type
+negative-sense ssRNA
+Protein Features
+surface glycoprotein, VP35
+Replication Behavior
+cytoplasmic replication
+Cell Entry Mechanisms
+macropinocytosis
+Immune Evasion Strategies
+interferon antagonism
+Expected Prediction
+Filovirus
+Family: Filoviridae
+Test Case 5: Tuberculosis
+Transmission Patterns
+airborne
+Genome Type
+dsDNA
+Protein Features
+mycolic acid synthesis enzymes
+Replication Behavior
+slow intracellular growth
+Cell Entry Mechanisms
+macrophage invasion
+Immune Evasion Strategies
+phagosome maturation inhibition
+Expected Prediction
+Bacterial pathogen
+Mycobacterium tuberculosis
+Test Case 6: Unknown Emerging Virus
+Transmission Patterns
+airborne, zoonotic
+Genome Type
+ssRNA
+Protein Features
+surface glycoprotein, protease activity
+Replication Behavior
+cytoplasmic replication, rapid cycle
+Cell Entry Mechanisms
+receptor binding, endosomal entry
+Immune Evasion Strategies
+interferon suppression, rapid mutation
+Expected Prediction
+Novel RNA virus
+Coronavirus-like or Paramyxovirus-like
+Confidence: Medium
+
+This is one of the best demos because it shows the AI can work with incomplete information.
+
+Test Case 7: Nipah Virus
+Transmission Patterns
+zoonotic, human-to-human
+Genome Type
+negative-sense ssRNA
+Protein Features
+fusion protein, attachment glycoprotein
+Replication Behavior
+cytoplasmic replication
+Cell Entry Mechanisms
+ephrin-B2 receptor binding
+Immune Evasion Strategies
+interferon inhibition
+Expected Prediction
+Henipavirus
+Family: Paramyxoviridae
+Test Case 8: Very Sparse Data Test
+Transmission Patterns
+airborne
+Genome Type
+ssRNA
+Protein Features
+glycoprotein
+Replication Behavior
+unknown
+Cell Entry Mechanisms
+unknown
+Immune Evasion Strategies
+unknown
+Expected Prediction
+Multiple possible viral families
+Low confidence
+Request more data
